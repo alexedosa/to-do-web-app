@@ -1,6 +1,7 @@
 Simple To-Do List
 
-Check it out: https://to-do-web-kmywkksnm-alexedosas-projects.vercel.app/
+Check it out: https://to-do-web-app-nine-xi.vercel.app/
+
 A basic web app to add and manage tasks.
 
 Tech
